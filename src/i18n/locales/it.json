@@ -1,0 +1,310 @@
+{
+  "nav": {
+    "home": "Home",
+    "services": "Servizi",
+    "about": "Chi Siamo",
+    "blog": "Blog",
+    "contact": "Contatti"
+  },
+  "hero": {
+    "title": "Potenzia l'innovazione con soluzioni basate sull'intelligenza artificiale",
+    "subtitle": "Trasforma il tuo business con automazione intelligente, applicazioni web all'avanguardia ed esperienze digitali senza soluzione di continuità",
+    "cta_primary": "Inizia Ora",
+    "cta_secondary": "Esplora i Servizi"
+  },
+  "services": {
+    "title": "I Nostri Servizi",
+    "subtitle": "Soluzioni complete basate sull'IA su misura per le tue esigenze",
+    "ai_automation": {
+      "name": "Automazione IA",
+      "description": "Ottimizza i processi aziendali con soluzioni di automazione intelligente",
+      "detail": "I nostri servizi di automazione IA aiutano le aziende a eliminare compiti ripetitivi, ridurre errori e aumentare la produttività attraverso algoritmi di machine learning e automazione intelligente dei processi."
+    },
+    "web_development": {
+      "name": "Sviluppo Web",
+      "description": "Crea applicazioni web potenti e scalabili con tecnologie moderne",
+      "detail": "Creiamo applicazioni web responsive e ad alte prestazioni utilizzando i framework più recenti e le migliori pratiche, assicurando che la tua presenza digitale si distingua."
+    },
+    "mobile_apps": {
+      "name": "App Mobile",
+      "description": "Soluzioni mobile native e cross-platform per iOS e Android",
+      "detail": "Dal concept al deployment, costruiamo applicazioni mobile intuitive che offrono esperienze utente eccezionali su tutti i dispositivi."
+    },
+    "digital_marketing": {
+      "name": "Marketing Digitale",
+      "description": "Strategie di marketing basate sui dati potenziate da insights IA",
+      "detail": "Sfrutta analytics e automazione basate sull'IA per ottimizzare le tue campagne di marketing, raggiungere il tuo pubblico target e massimizzare il ROI."
+    },
+    "data_analytics": {
+      "name": "Analisi Dati",
+      "description": "Trasforma i dati grezzi in business intelligence azionabile",
+      "detail": "Le nostre soluzioni di analytics avanzate ti aiutano a prendere decisioni informate estraendo insights significativi dai tuoi dati usando IA e machine learning."
+    },
+    "cloud_solutions": {
+      "name": "Soluzioni Cloud",
+      "description": "Infrastruttura cloud scalabile per le aziende moderne",
+      "detail": "Migra, distribuisci e gestisci le tue applicazioni su piattaforme cloud sicure e scalabili con la nostra guida esperta e supporto."
+    }
+  },
+  "about": {
+    "title": "Chi Siamo",
+    "mission": "La Nostra Missione",
+    "mission_text": "Permettiamo alle aziende di prosperare nell'era digitale fornendo soluzioni innovative basate sull'IA che guidano crescita, efficienza e trasformazione.",
+    "vision": "La Nostra Visione",
+    "vision_text": "Essere la forza trainante nella trasformazione digitale basata sull'IA, rendendo la tecnologia avanzata accessibile e vantaggiosa per aziende di tutte le dimensioni.",
+    "team": "Il Nostro Team",
+    "values": "Valori Fondamentali",
+    "value_innovation": "Innovazione",
+    "value_innovation_text": "Spingiamo costantemente i confini con tecnologia all'avanguardia",
+    "value_quality": "Qualità",
+    "value_quality_text": "Offriamo eccellenza in ogni progetto che realizziamo",
+    "value_partnership": "Partnership",
+    "value_partnership_text": "Costruiamo relazioni durature attraverso la collaborazione"
+  },
+  "blog": {
+    "title": "Ultimi Approfondimenti",
+    "subtitle": "Rimani aggiornato sulle ultime tendenze in IA e tecnologia",
+    "read_more": "Leggi Tutto"
+  },
+  "contact": {
+    "title": "Costruiamo qualcosa di intelligente insieme",
+    "subtitle": "Contatta il nostro team per discutere il tuo prossimo progetto",
+    "form_name": "Nome",
+    "form_email": "Email",
+    "form_phone": "Telefono",
+    "form_message": "Messaggio",
+    "form_submit": "Invia Messaggio",
+    "form_success": "Grazie! Ti risponderemo presto.",
+    "company_info": "Informazioni Aziendali",
+    "address": "Via Innovazione 123, Tech City, TC 12345",
+    "email": "ciao@vibebuild.com",
+    "phone": "+39 (555) 123-4567"
+  },
+  "footer": {
+    "about": "Vibe Build è un'agenzia software basata sull'IA specializzata in automazione, applicazioni web ed esperienze digitali che trasformano le aziende.",
+    "quick_links": "Link Rapidi",
+    "connect": "Connettiti Con Noi",
+    "rights": "Tutti i diritti riservati."
+  },
+  "chat": {
+    "tooltip": "Contattaci"
+  },
+  "theme": {
+    "toggle": "Cambia tema",
+    "light": "Modalità chiara",
+    "dark": "Modalità scura"
+  },
+  "faq": {
+    "title": "Domande Frequenti",
+    "home": [
+      {
+        "question": "Quali servizi offre Vibe Build?",
+        "answer": "Offriamo una gamma completa di servizi basati sull'IA inclusi automazione, sviluppo web, app mobile, marketing digitale, analisi dati e soluzioni cloud."
+      },
+      {
+        "question": "Quanto tempo richiede un progetto tipico?",
+        "answer": "I tempi del progetto variano in base alla complessità e all'ambito. Una semplice app web può richiedere 4-6 settimane, mentre progetti complessi di automazione IA possono richiedere 3-6 mesi. Forniamo tempistiche dettagliate durante la consultazione iniziale."
+      },
+      {
+        "question": "Lavorate con startup o solo con aziende consolidate?",
+        "answer": "Lavoriamo con aziende di tutte le dimensioni, dalle startup alle organizzazioni enterprise. Le nostre soluzioni sono scalabili e personalizzate per soddisfare le tue esigenze specifiche e il tuo budget."
+      },
+      {
+        "question": "Quali tecnologie utilizzate?",
+        "answer": "Utilizziamo tecnologie all'avanguardia tra cui React, Node.js, Python, TensorFlow, AWS, Azure e vari framework IA/ML per fornire soluzioni robuste e scalabili."
+      },
+      {
+        "question": "Potete integrare l'IA nei nostri sistemi esistenti?",
+        "answer": "Assolutamente! Siamo specializzati nell'integrare perfettamente capacità IA nei sistemi esistenti, assicurando un'interruzione minima massimizzando i guadagni di efficienza."
+      },
+      {
+        "question": "Fornite supporto e manutenzione continuativi?",
+        "answer": "Sì, offriamo pacchetti completi di supporto e manutenzione per garantire che le tue soluzioni continuino a funzionare in modo ottimale ed evolvano con le esigenze della tua azienda."
+      },
+      {
+        "question": "Come garantite la sicurezza dei dati?",
+        "answer": "Implementiamo pratiche di sicurezza leader del settore tra cui crittografia, autenticazione sicura, audit di sicurezza regolari e conformità con GDPR e altre normative pertinenti."
+      },
+      {
+        "question": "Qual è il vostro modello di prezzo?",
+        "answer": "Il nostro prezzo è basato sul progetto e dipende dall'ambito, complessità e timeline. Forniamo preventivi trasparenti dopo aver compreso le tue esigenze durante una consultazione gratuita."
+      },
+      {
+        "question": "Potete aiutare con la trasformazione digitale?",
+        "answer": "Sì, la trasformazione digitale è una delle nostre specialità principali. Aiutiamo le aziende a modernizzare le loro operazioni, adottare nuove tecnologie e sfruttare l'IA per il vantaggio competitivo."
+      },
+      {
+        "question": "Come posso iniziare con Vibe Build?",
+        "answer": "Compila semplicemente il nostro modulo di contatto o pianifica una chiamata di consultazione gratuita. Discuteremo le tue esigenze, forniremo raccomandazioni e delineeremo un percorso chiaro da seguire."
+      }
+    ],
+    "services": [
+      {
+        "question": "Quale servizio è giusto per la mia azienda?",
+        "answer": "Il miglior servizio dipende dai tuoi obiettivi e sfide specifici. Offriamo consultazioni gratuite per valutare le tue esigenze e raccomandare le soluzioni più adatte."
+      },
+      {
+        "question": "Potete combinare più servizi in un progetto?",
+        "answer": "Assolutamente! Spesso integriamo più servizi per creare soluzioni complete. Ad esempio, combinando lo sviluppo web con l'automazione IA per il massimo impatto."
+      },
+      {
+        "question": "Offrite soluzioni personalizzate?",
+        "answer": "Sì, tutti i nostri servizi sono personalizzabili. Non crediamo negli approcci standard e personalizziamo ogni soluzione secondo le tue esigenze uniche."
+      },
+      {
+        "question": "Quali settori servite?",
+        "answer": "Serviamo diversi settori tra cui sanità, finanza, e-commerce, manifatturiero, istruzione e altro. Le nostre soluzioni sono indipendenti dal settore e adattabili."
+      },
+      {
+        "question": "Come misurate il successo del progetto?",
+        "answer": "Definiamo KPI chiari all'inizio del progetto, inclusi metriche di performance, soddisfazione dell'utente, ROI e impatto aziendale. Il successo è misurato rispetto a questi benchmark concordati."
+      },
+      {
+        "question": "Potete scalare le soluzioni man mano che la nostra azienda cresce?",
+        "answer": "Sì, la scalabilità è integrata in ogni soluzione che creiamo. Le nostre architetture sono progettate per crescere con la tua azienda senza richiedere ricostruzioni complete."
+      },
+      {
+        "question": "Fornite formazione per il nostro team?",
+        "answer": "Sì, offriamo formazione completa e documentazione per garantire che il tuo team possa utilizzare e gestire efficacemente le soluzioni che forniamo."
+      },
+      {
+        "question": "Cosa succede se abbiamo bisogno di modifiche dopo il lancio?",
+        "answer": "Offriamo pacchetti di manutenzione flessibili e siamo sempre disponibili per aggiornamenti, miglioramenti o aggiunte di nuove funzionalità man mano che le tue esigenze evolvono."
+      },
+      {
+        "question": "Potete lavorare con il nostro team di sviluppo esistente?",
+        "answer": "Assolutamente! Collaboriamo frequentemente con team interni, fornendo competenze, capacità aggiuntive o competenze specializzate secondo necessità."
+      },
+      {
+        "question": "Come gestite la comunicazione del progetto?",
+        "answer": "Utilizziamo strumenti moderni di gestione progetti e manteniamo una comunicazione regolare attraverso riunioni programmate, report di avanzamento e canali dedicati Slack/Teams."
+      }
+    ],
+    "about": [
+      {
+        "question": "Da quanto tempo Vibe Build è in attività?",
+        "answer": "Anche se siamo un'agenzia moderna, il nostro team porta decenni di esperienza combinata in IA, sviluppo software e trasformazione digitale."
+      },
+      {
+        "question": "Dove si trova Vibe Build?",
+        "answer": "Siamo un'azienda globale con membri del team in più fusi orari, permettendoci di fornire supporto 24/7 e lavorare con clienti in tutto il mondo."
+      },
+      {
+        "question": "Cosa rende Vibe Build diversa?",
+        "answer": "La nostra combinazione unica di competenza in IA, pensiero creativo di design e acume aziendale ci permette di fornire soluzioni che non sono solo tecnicamente eccellenti ma guidano anche un vero valore aziendale."
+      },
+      {
+        "question": "Avete casi studio o esempi di portfolio?",
+        "answer": "Sì, abbiamo numerosi casi studio che mostrano progetti di successo in vari settori. Contattaci per conoscere esempi rilevanti per il tuo settore."
+      },
+      {
+        "question": "Quali certificazioni possiede il vostro team?",
+        "answer": "Il nostro team possiede varie certificazioni del settore tra cui AWS, Azure, Google Cloud e certificazioni specializzate IA/ML da istituzioni leader."
+      },
+      {
+        "question": "Seguite metodologie agili?",
+        "answer": "Sì, utilizziamo principalmente metodologie agili con sprint, demo regolari e sviluppo iterativo per garantire flessibilità e miglioramento continuo."
+      },
+      {
+        "question": "Possiamo visitare il vostro ufficio?",
+        "answer": "Operiamo da remoto ma siamo felici di organizzare videochiamate o incontrarci presso la tua sede per discussioni e presentazioni importanti."
+      },
+      {
+        "question": "Offrite partnership o servizi white-label?",
+        "answer": "Sì, siamo aperti a partnership strategiche e accordi white-label. Contattaci per discutere opportunità di collaborazione."
+      },
+      {
+        "question": "Com'è la cultura aziendale?",
+        "answer": "Promuoviamo una cultura di innovazione, apprendimento continuo, collaborazione e orientamento al cliente. Il nostro team è appassionato di tecnologia e risoluzione di problemi reali."
+      },
+      {
+        "question": "Come vi aggiornate con le ultime tecnologie?",
+        "answer": "Investiamo molto nell'apprendimento continuo, partecipiamo alle principali conferenze tecnologiche, contribuiamo all'open-source e manteniamo partnership con i principali fornitori di tecnologia."
+      }
+    ],
+    "blog": [
+      {
+        "question": "Quanto spesso pubblicate nuovi post sul blog?",
+        "answer": "Pubblichiamo nuovi contenuti settimanalmente, coprendo le ultime tendenze in IA, tecnologia e trasformazione digitale."
+      },
+      {
+        "question": "Posso iscrivermi al vostro blog?",
+        "answer": "Sì, puoi iscriverti alla nostra newsletter per ricevere aggiornamenti sui nuovi post direttamente nella tua casella di posta."
+      },
+      {
+        "question": "Accettate post degli ospiti?",
+        "answer": "Occasionalmente accettiamo post di ospiti di alta qualità da esperti del settore. Contattaci con la tua proposta."
+      },
+      {
+        "question": "Posso condividere il contenuto del vostro blog?",
+        "answer": "Assolutamente! Incoraggiamo la condivisione dei nostri contenuti. Ti preghiamo di fornire un'attribuzione adeguata e un link all'articolo originale."
+      },
+      {
+        "question": "Offrite white paper o guide approfondite?",
+        "answer": "Sì, pubblichiamo regolarmente guide complete e white paper su vari argomenti tecnologici. Controlla la nostra sezione risorse."
+      },
+      {
+        "question": "Come posso suggerire un argomento per il blog?",
+        "answer": "Ci piace sentire i nostri lettori! Inviaci i tuoi suggerimenti per argomenti attraverso il nostro modulo di contatto."
+      },
+      {
+        "question": "I vostri post del blog sono disponibili in più lingue?",
+        "answer": "Sì, gli articoli chiave sono disponibili sia in inglese che in italiano, con più lingue in arrivo presto."
+      },
+      {
+        "question": "Posso usare il contenuto del vostro blog per scopi educativi?",
+        "answer": "Sì, puoi usare i nostri contenuti per scopi educativi con un'attribuzione adeguata. Per uso commerciale, ti preghiamo di contattarci."
+      },
+      {
+        "question": "Avete un podcast o contenuti video?",
+        "answer": "Stiamo espandendo nei contenuti multimediali. Resta sintonizzato per prossimi podcast e serie video."
+      },
+      {
+        "question": "Come posso rimanere aggiornato con i vostri ultimi contenuti?",
+        "answer": "Seguici sui social media, iscriviti alla nostra newsletter o controlla il nostro blog regolarmente per gli ultimi aggiornamenti."
+      }
+    ],
+    "contact": [
+      {
+        "question": "Qual è il modo migliore per contattarvi?",
+        "answer": "Il modulo di contatto su questa pagina è il modo più veloce per raggiungerci. In genere rispondiamo entro 24 ore nei giorni lavorativi."
+      },
+      {
+        "question": "Offrite consultazioni gratuite?",
+        "answer": "Sì, offriamo consultazioni iniziali complementari per comprendere le tue esigenze e discutere come possiamo aiutare."
+      },
+      {
+        "question": "Quali informazioni dovrei includere nella mia richiesta?",
+        "answer": "Includi dettagli sui tuoi obiettivi di progetto, timeline, fascia di budget e qualsiasi requisito specifico o sfida che stai affrontando."
+      },
+      {
+        "question": "Posso programmare una videochiamata?",
+        "answer": "Assolutamente! Dopo la tua richiesta iniziale, organizzeremo una videochiamata al tuo orario comodo per discutere il tuo progetto in dettaglio."
+      },
+      {
+        "question": "Firmate accordi di non divulgazione?",
+        "answer": "Sì, siamo felici di firmare accordi di non divulgazione per proteggere le tue informazioni confidenziali e la proprietà intellettuale."
+      },
+      {
+        "question": "Quali sono i vostri orari di ufficio?",
+        "answer": "Il nostro team globale ci permette di soddisfare vari fusi orari. Lavoreremo con il tuo programma per trovare orari di riunione convenienti."
+      },
+      {
+        "question": "Quanto velocemente potete iniziare un progetto?",
+        "answer": "A seconda del nostro carico di lavoro attuale e della complessità del progetto, possiamo tipicamente iniziare entro 1-2 settimane dall'accordo."
+      },
+      {
+        "question": "Fornite stime di progetto prima dell'impegno?",
+        "answer": "Sì, dopo aver compreso i tuoi requisiti, forniamo stime dettagliate del progetto inclusi timeline, costi e deliverable."
+      },
+      {
+        "question": "Potete fornire referenze da clienti passati?",
+        "answer": "Sì, possiamo metterti in contatto con referenze da clienti soddisfatti in settori simili o con tipi di progetto simili."
+      },
+      {
+        "question": "Cosa succede se non sono sicuro di cosa ho bisogno?",
+        "answer": "Va bene! Il nostro processo di consultazione include valutazione delle esigenze e raccomandazioni. Ti aiuteremo a chiarire i requisiti e trovare il miglior approccio."
+      }
+    ]
+  }
+}

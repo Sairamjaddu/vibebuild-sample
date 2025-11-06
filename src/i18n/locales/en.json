@@ -1,0 +1,310 @@
+{
+  "nav": {
+    "home": "Home",
+    "services": "Services",
+    "about": "About",
+    "blog": "Blog",
+    "contact": "Contact"
+  },
+  "hero": {
+    "title": "Empowering Innovation with AI-Driven Solutions",
+    "subtitle": "Transform your business with intelligent automation, cutting-edge web applications, and seamless digital experiences",
+    "cta_primary": "Get Started",
+    "cta_secondary": "Explore Services"
+  },
+  "services": {
+    "title": "Our Services",
+    "subtitle": "Comprehensive AI-powered solutions tailored to your needs",
+    "ai_automation": {
+      "name": "AI Automation",
+      "description": "Streamline your business processes with intelligent automation solutions",
+      "detail": "Our AI automation services help businesses eliminate repetitive tasks, reduce errors, and increase productivity through machine learning algorithms and intelligent process automation."
+    },
+    "web_development": {
+      "name": "Web Development",
+      "description": "Build powerful, scalable web applications with modern technologies",
+      "detail": "We create responsive, high-performance web applications using the latest frameworks and best practices, ensuring your digital presence stands out."
+    },
+    "mobile_apps": {
+      "name": "Mobile Apps",
+      "description": "Native and cross-platform mobile solutions for iOS and Android",
+      "detail": "From concept to deployment, we build intuitive mobile applications that deliver exceptional user experiences across all devices."
+    },
+    "digital_marketing": {
+      "name": "Digital Marketing",
+      "description": "Data-driven marketing strategies powered by AI insights",
+      "detail": "Leverage AI-powered analytics and automation to optimize your marketing campaigns, reach your target audience, and maximize ROI."
+    },
+    "data_analytics": {
+      "name": "Data Analytics",
+      "description": "Transform raw data into actionable business intelligence",
+      "detail": "Our advanced analytics solutions help you make informed decisions by extracting meaningful insights from your data using AI and machine learning."
+    },
+    "cloud_solutions": {
+      "name": "Cloud Solutions",
+      "description": "Scalable cloud infrastructure for modern businesses",
+      "detail": "Migrate, deploy, and manage your applications on secure, scalable cloud platforms with our expert guidance and support."
+    }
+  },
+  "about": {
+    "title": "About Vibe Build",
+    "mission": "Our Mission",
+    "mission_text": "We empower businesses to thrive in the digital age by delivering innovative AI-driven solutions that drive growth, efficiency, and transformation.",
+    "vision": "Our Vision",
+    "vision_text": "To be the leading force in AI-powered digital transformation, making advanced technology accessible and beneficial for businesses of all sizes.",
+    "team": "Our Team",
+    "values": "Core Values",
+    "value_innovation": "Innovation",
+    "value_innovation_text": "Constantly pushing boundaries with cutting-edge technology",
+    "value_quality": "Quality",
+    "value_quality_text": "Delivering excellence in every project we undertake",
+    "value_partnership": "Partnership",
+    "value_partnership_text": "Building lasting relationships through collaboration"
+  },
+  "blog": {
+    "title": "Latest Insights",
+    "subtitle": "Stay updated with the latest trends in AI and technology",
+    "read_more": "Read More"
+  },
+  "contact": {
+    "title": "Let's Build Something Intelligent Together",
+    "subtitle": "Get in touch with our team to discuss your next project",
+    "form_name": "Name",
+    "form_email": "Email",
+    "form_phone": "Phone",
+    "form_message": "Message",
+    "form_submit": "Send Message",
+    "form_success": "Thank you! We'll get back to you soon.",
+    "company_info": "Company Information",
+    "address": "123 Innovation Street, Tech City, TC 12345",
+    "email": "hello@vibebuild.com",
+    "phone": "+1 (555) 123-4567"
+  },
+  "footer": {
+    "about": "Vibe Build is an AI-driven software agency specializing in automation, web applications, and digital experiences that transform businesses.",
+    "quick_links": "Quick Links",
+    "connect": "Connect With Us",
+    "rights": "All rights reserved."
+  },
+  "chat": {
+    "tooltip": "Contact Us"
+  },
+  "theme": {
+    "toggle": "Toggle theme",
+    "light": "Light mode",
+    "dark": "Dark mode"
+  },
+  "faq": {
+    "title": "Frequently Asked Questions",
+    "home": [
+      {
+        "question": "What services does Vibe Build offer?",
+        "answer": "We offer a comprehensive range of AI-driven services including automation, web development, mobile apps, digital marketing, data analytics, and cloud solutions."
+      },
+      {
+        "question": "How long does a typical project take?",
+        "answer": "Project timelines vary based on complexity and scope. A simple web app might take 4-6 weeks, while complex AI automation projects can take 3-6 months. We provide detailed timelines during our initial consultation."
+      },
+      {
+        "question": "Do you work with startups or only established businesses?",
+        "answer": "We work with businesses of all sizes, from startups to enterprise organizations. Our solutions are scalable and tailored to meet your specific needs and budget."
+      },
+      {
+        "question": "What technologies do you use?",
+        "answer": "We use cutting-edge technologies including React, Node.js, Python, TensorFlow, AWS, Azure, and various AI/ML frameworks to deliver robust, scalable solutions."
+      },
+      {
+        "question": "Can you integrate AI into our existing systems?",
+        "answer": "Absolutely! We specialize in seamlessly integrating AI capabilities into existing systems, ensuring minimal disruption while maximizing efficiency gains."
+      },
+      {
+        "question": "Do you provide ongoing support and maintenance?",
+        "answer": "Yes, we offer comprehensive support and maintenance packages to ensure your solutions continue to perform optimally and evolve with your business needs."
+      },
+      {
+        "question": "How do you ensure data security?",
+        "answer": "We implement industry-leading security practices including encryption, secure authentication, regular security audits, and compliance with GDPR and other relevant regulations."
+      },
+      {
+        "question": "What is your pricing model?",
+        "answer": "Our pricing is project-based and depends on scope, complexity, and timeline. We provide transparent quotes after understanding your requirements during a free consultation."
+      },
+      {
+        "question": "Can you help with digital transformation?",
+        "answer": "Yes, digital transformation is one of our core specialties. We help businesses modernize their operations, adopt new technologies, and leverage AI for competitive advantage."
+      },
+      {
+        "question": "How do I get started with Vibe Build?",
+        "answer": "Simply fill out our contact form or schedule a free consultation call. We'll discuss your needs, provide recommendations, and outline a clear path forward."
+      }
+    ],
+    "services": [
+      {
+        "question": "Which service is right for my business?",
+        "answer": "The best service depends on your specific goals and challenges. We offer free consultations to assess your needs and recommend the most suitable solutions."
+      },
+      {
+        "question": "Can you combine multiple services in one project?",
+        "answer": "Absolutely! We often integrate multiple services to create comprehensive solutions. For example, combining web development with AI automation for maximum impact."
+      },
+      {
+        "question": "Do you offer custom solutions?",
+        "answer": "Yes, all our services are customizable. We don't believe in one-size-fits-all approaches and tailor every solution to your unique requirements."
+      },
+      {
+        "question": "What industries do you serve?",
+        "answer": "We serve diverse industries including healthcare, finance, e-commerce, manufacturing, education, and more. Our solutions are industry-agnostic and adaptable."
+      },
+      {
+        "question": "How do you measure project success?",
+        "answer": "We define clear KPIs at project start, including performance metrics, user satisfaction, ROI, and business impact. Success is measured against these agreed-upon benchmarks."
+      },
+      {
+        "question": "Can you scale solutions as our business grows?",
+        "answer": "Yes, scalability is built into every solution we create. Our architectures are designed to grow with your business without requiring complete rebuilds."
+      },
+      {
+        "question": "Do you provide training for our team?",
+        "answer": "Yes, we offer comprehensive training and documentation to ensure your team can effectively use and manage the solutions we deliver."
+      },
+      {
+        "question": "What happens if we need changes after launch?",
+        "answer": "We offer flexible maintenance packages and are always available for updates, enhancements, or new feature additions as your needs evolve."
+      },
+      {
+        "question": "Can you work with our existing development team?",
+        "answer": "Absolutely! We frequently collaborate with in-house teams, providing expertise, additional capacity, or specialized skills as needed."
+      },
+      {
+        "question": "How do you handle project communication?",
+        "answer": "We use modern project management tools and maintain regular communication through scheduled meetings, progress reports, and dedicated Slack/Teams channels."
+      }
+    ],
+    "about": [
+      {
+        "question": "How long has Vibe Build been in business?",
+        "answer": "While we're a modern agency, our team brings decades of combined experience in AI, software development, and digital transformation."
+      },
+      {
+        "question": "Where is Vibe Build located?",
+        "answer": "We're a global company with team members across multiple time zones, allowing us to provide 24/7 support and work with clients worldwide."
+      },
+      {
+        "question": "What makes Vibe Build different?",
+        "answer": "Our unique combination of AI expertise, creative design thinking, and business acumen allows us to deliver solutions that are not just technically excellent but also drive real business value."
+      },
+      {
+        "question": "Do you have case studies or portfolio examples?",
+        "answer": "Yes, we have numerous case studies showcasing successful projects across various industries. Contact us to learn about relevant examples for your sector."
+      },
+      {
+        "question": "What certifications does your team hold?",
+        "answer": "Our team holds various industry certifications including AWS, Azure, Google Cloud, and specialized AI/ML certifications from leading institutions."
+      },
+      {
+        "question": "Do you follow agile methodologies?",
+        "answer": "Yes, we primarily use agile methodologies with sprints, regular demos, and iterative development to ensure flexibility and continuous improvement."
+      },
+      {
+        "question": "Can we visit your office?",
+        "answer": "We operate remotely but are happy to arrange video calls or meet at your location for important discussions and presentations."
+      },
+      {
+        "question": "Do you offer partnerships or white-label services?",
+        "answer": "Yes, we're open to strategic partnerships and white-label arrangements. Contact us to discuss collaboration opportunities."
+      },
+      {
+        "question": "What is your company culture like?",
+        "answer": "We foster a culture of innovation, continuous learning, collaboration, and customer-centricity. Our team is passionate about technology and solving real-world problems."
+      },
+      {
+        "question": "How do you stay updated with latest technologies?",
+        "answer": "We invest heavily in continuous learning, attend major tech conferences, contribute to open-source, and maintain partnerships with leading technology providers."
+      }
+    ],
+    "blog": [
+      {
+        "question": "How often do you publish new blog posts?",
+        "answer": "We publish new content weekly, covering the latest trends in AI, technology, and digital transformation."
+      },
+      {
+        "question": "Can I subscribe to your blog?",
+        "answer": "Yes, you can subscribe to our newsletter to receive updates about new posts directly in your inbox."
+      },
+      {
+        "question": "Do you accept guest posts?",
+        "answer": "We occasionally accept high-quality guest posts from industry experts. Contact us with your proposal."
+      },
+      {
+        "question": "Can I share your blog content?",
+        "answer": "Absolutely! We encourage sharing our content. Please provide proper attribution and link back to the original article."
+      },
+      {
+        "question": "Do you offer whitepapers or in-depth guides?",
+        "answer": "Yes, we regularly publish comprehensive guides and whitepapers on various technology topics. Check our resources section."
+      },
+      {
+        "question": "How can I suggest a blog topic?",
+        "answer": "We love hearing from our readers! Send us your topic suggestions through our contact form."
+      },
+      {
+        "question": "Are your blog posts available in multiple languages?",
+        "answer": "Yes, key articles are available in both English and Italian, with more languages coming soon."
+      },
+      {
+        "question": "Can I use your blog content for educational purposes?",
+        "answer": "Yes, you can use our content for educational purposes with proper attribution. For commercial use, please contact us."
+      },
+      {
+        "question": "Do you have a podcast or video content?",
+        "answer": "We're expanding into multimedia content. Stay tuned for upcoming podcasts and video series."
+      },
+      {
+        "question": "How can I stay updated with your latest content?",
+        "answer": "Follow us on social media, subscribe to our newsletter, or check our blog regularly for the latest updates."
+      }
+    ],
+    "contact": [
+      {
+        "question": "What's the best way to reach you?",
+        "answer": "The contact form on this page is the fastest way to reach us. We typically respond within 24 hours on business days."
+      },
+      {
+        "question": "Do you offer free consultations?",
+        "answer": "Yes, we offer complimentary initial consultations to understand your needs and discuss how we can help."
+      },
+      {
+        "question": "What information should I include in my inquiry?",
+        "answer": "Include details about your project goals, timeline, budget range, and any specific requirements or challenges you're facing."
+      },
+      {
+        "question": "Can I schedule a video call?",
+        "answer": "Absolutely! After your initial inquiry, we'll arrange a video call at your convenience to discuss your project in detail."
+      },
+      {
+        "question": "Do you sign NDAs?",
+        "answer": "Yes, we're happy to sign Non-Disclosure Agreements to protect your confidential information and intellectual property."
+      },
+      {
+        "question": "What are your business hours?",
+        "answer": "Our global team allows us to accommodate various time zones. We'll work with your schedule to find convenient meeting times."
+      },
+      {
+        "question": "How quickly can you start a project?",
+        "answer": "Depending on our current workload and project complexity, we can typically begin within 1-2 weeks of agreement."
+      },
+      {
+        "question": "Do you provide project estimates before commitment?",
+        "answer": "Yes, after understanding your requirements, we provide detailed project estimates including timeline, costs, and deliverables."
+      },
+      {
+        "question": "Can you provide references from past clients?",
+        "answer": "Yes, we can connect you with references from satisfied clients in similar industries or with similar project types."
+      },
+      {
+        "question": "What if I'm not sure what I need?",
+        "answer": "That's okay! Our consultation process includes needs assessment and recommendations. We'll help you clarify requirements and find the best approach."
+      }
+    ]
+  }
+}
